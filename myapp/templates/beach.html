@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Sunny Beaches</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body{margin:0;font-family:Poppins,sans-serif;background:#f8f9fb}
+header{
+height:60vh;
+background:url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e") center/cover;
+display:flex;align-items:center;justify-content:center;color:white
+}
+section{padding:40px;text-align:center}
+img{width:90%;max-width:900px;border-radius:15px;margin:20px 0}
+a{text-decoration:none;color:#0099cc;font-weight:600}
+</style>
+</head>
+
+<body>
+<header><h1>Sunny Beaches</h1></header>
+<section>
+<p>Beaches offer peace, sunsets, and refreshing ocean views.</p>
+<img src="https://images.unsplash.com/photo-1493558103817-58b2924bce98">
+<br><a href="{% url 'page1' %}">← Back to Home</a>
+</section>
+</body>
+</html>

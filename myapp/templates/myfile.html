@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Wanderly | Travel Blog</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+body{background:#f5f7fb;color:#333}
+
+/* NAV */
+nav{
+background:#fff;
+padding:15px;
+position:sticky;
+top:0;
+box-shadow:0 2px 10px rgba(0,0,0,0.1)
+}
+nav ul{
+display:flex;
+justify-content:center;
+gap:30px;
+list-style:none
+}
+nav a{text-decoration:none;color:#333;font-weight:500}
+
+/* HERO */
+header{
+height:85vh;
+background:
+linear-gradient(rgba(0,0,0,0.45),rgba(0,0,0,0.45)),
+url("https://images.unsplash.com/photo-1501785888041-af3ef285b470") center/cover;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:#fff
+}
+header h1{font-size:3.5rem}
+header p{font-size:1.2rem;margin-top:10px}
+
+/* SECTION */
+.container{
+max-width:1100px;
+margin:auto;
+padding:60px 20px
+}
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px
+}
+.card{
+background:#fff;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 10px 25px rgba(0,0,0,0.1)
+}
+.card img{width:100%;height:220px;object-fit:cover}
+.card-content{padding:20px}
+.card-content h3{margin-bottom:10px}
+.card-content a{
+display:inline-block;
+margin-top:10px;
+text-decoration:none;
+color:#0099cc;
+font-weight:600
+}
+
+/* FOOTER */
+footer{
+background:#111;
+color:#aaa;
+text-align:center;
+padding:25px
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<ul>
+<li><a href="{% url 'page1' %}">Home</a></li>
+<li><a href="{% url 'page2' %}">Beaches</a></li>
+<li><a href="{% url 'page3' %}">Cities</a></li>
+<li><a href="{% url 'page4' %}">Mountains</a></li>
+</ul>
+</nav>
+
+<header>
+<div>
+<h1>Wanderly</h1>
+<p>Explore beautiful places around the world</p>
+</div>
+</header>
+
+<section class="container">
+<div class="cards">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e">
+<div class="card-content">
+<h3>Sunny Beaches</h3>
+<p>Relax by crystal-clear waters and golden sands.</p>
+<a href="beaches.html">Explore →</a>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1494526585095-c41746248156">
+<div class="card-content">
+<h3>City Escapes</h3>
+<p>Discover modern cities full of culture and life.</p>
+<a href="city.html">Explore →</a>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470">
+<div class="card-content">
+<h3>Mountain Views</h3>
+<p>Breathtaking peaks and peaceful nature.</p>
+<a href="mountains.html">Explore →</a>
+</div>
+</div>
+
+</div>
+</section>
+
+<footer>
+<p>© 2026 Wanderly | Travel Blog</p>
+</footer>
+
+</body>
+</html>
